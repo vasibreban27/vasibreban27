@@ -1,12 +1,12 @@
-<h1 align="center">Hi, I'm Vasile 👋</h1>
+
+<h1 align="center">Vasile Breban</h1>
 
 <h3 align="center">
-Computer Science Student passionate about Full-Stack Development
+  Software Engineer & Computer Science Student
 </h3>
 
 <p align="center">
-  I enjoy building practical web applications using Java, Spring Boot,
-  React and TypeScript.
+  Backend Engineering • Full-Stack Development • Distributed Systems
 </p>
 
 <p align="center">
@@ -16,64 +16,254 @@ Computer Science Student passionate about Full-Stack Development
 
 ---
 
-### 👨‍💻 About me
+## About Me
 
-* 🎓 Fourth-year Computer Science student in Cluj-Napoca, Romania
-* 🔭 Currently working on **BookNest**, a marketplace for buying and selling books
-* 🌱 Improving my knowledge of **Spring Boot, React and PostgreSQL**
-* 🤝 Experienced in collaborative development using Git and GitHub
-* 💡 Interested in backend development, full-stack applications and software engineering
+I am a Junior Java Developer at **NextTech** and a fourth-year 
+Computer Science student based in Cluj-Napoca, Romania.
 
-### 🛠️ Technologies
+My primary focus is software engineering, particularly backend 
+development, software architecture and distributed systems. I enjoy 
+designing and implementing reliable, maintainable applications 
+while continuously expanding my knowledge of modern technologies 
+and engineering practices.
+
+Beyond traditional software development, I am interested in 
+optimization algorithms, artificial intelligence and agentic 
+software development workflows.
+
+## Professional Experience
+
+### NextTech — Junior Java Developer
+
+**Present**
+
+- Developing backend solutions using Java and Spring Boot.
+- Implementing business logic, REST APIs and database operations.
+- Working with relational databases and database migrations.
+- Writing unit and integration tests to ensure software quality.
+- Participating in collaborative development, code reviews and 
+  version control workflows.
+
+**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA,
+PostgreSQL, Flyway, Docker, Git.
+
+### Holisun — Software Development Intern
+
+**July 2026 – August 2026**
+
+- Contributed to the development of a billing and financial 
+  management system.
+- Implemented business functionality, data validation and 
+  database operations.
+- Developed financial reporting and document export features.
+- Collaborated with other developers on application improvements
+  and automated testing.
+
+**Technologies:** PHP, Laravel, Blade, MySQL, Tailwind CSS, Git.
+
+---
+
+## Technical Skills
+
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,typescript,javascript,php,laravel,cpp,python" />
+  <img src="https://skillicons.dev/icons?i=java,python,ts,js,php,cpp" />
 </p>
+
+Java · Python · TypeScript · JavaScript · PHP · C++
+
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,tailwind,vite,maven,git,github,postman" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,laravel,maven" />
 </p>
 
-### 🚀 Featured projects
+Spring Boot · Spring Security · Spring Data JPA · Hibernate · 
+Laravel · REST APIs · Maven
 
-#### 📚 BookNest
+### Frontend Development
 
-A full-stack marketplace where users can publish, discover and purchase books.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,html,css,tailwind,vite" />
+</p>
 
-**Technologies:** Java, Spring Boot, Spring Security, React, TypeScript and PostgreSQL.
+React · Vue.js · HTML · CSS · Tailwind CSS · Vite
 
-#### 📸 Instagram Clone
+### Databases & Persistence
 
-A full-stack social media platform where users can share images, interact through posts and comments, search content and manage their profiles.
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
 
-**Technologies:** Java, Spring Boot, Spring Security, JWT, React, PostgreSQL, Spring Data JPA and Cloudinary.
+PostgreSQL · MySQL · Flyway · Relational Database Design
 
-#### 🧾 BFMS
+### Infrastructure & Development Tools
 
-A billing and financial management system developed collaboratively during an internship.
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,idea,pycharm" />
+</p>
 
-**Technologies:** Laravel, Blade, MySQL and Tailwind CSS.
+Docker · Docker Compose · Traefik · Git · GitHub · Linux · WSL ·
+Postman · IntelliJ IDEA · PyCharm
 
-#### 🚨 ResQ – PoliHack
+### Artificial Intelligence & Computer Vision
 
-A progressive web application that connects people in emergency situations
-with nearby responders.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv" />
+</p>
 
-**Technologies:** Vue, Spring Boot and PostgreSQL.
+NumPy · Pandas · PyTorch · OpenCV · Machine Learning ·
+Image Processing
 
-#### 🗑️ TACO Trash Instance Segmentation
+### Software Engineering Practices
 
-A computer vision project for detecting and segmenting waste items in images using the TACO dataset.
+- Object-Oriented Programming and SOLID principles
+- RESTful API design
+- Microservice architecture
+- Authentication and authorization
+- Unit and integration testing
+- Database migrations
+- Clean code and maintainability
+- Collaborative development and code reviews
 
-**Technologies:** Python, PyTorch, Mask R-CNN and Jupyter Notebook.
+---
 
-#### 🚦 Traffic Sign Detection
+## Selected Projects
 
-A computer vision project for traffic sign detection and image processing.
+### Bayesian Portfolio Optimization
 
-**Technologies:** C++, OpenCV and image-processing algorithms.
+**Bachelor's Thesis | In Development**
 
-### 📫 Contact
+A research-oriented project exploring Bayesian approaches to 
+financial portfolio optimization, with an emphasis on uncertainty 
+estimation, asset allocation and investment decision-making.
 
-* LinkedIn: [Vasile Breban](https://www.linkedin.com/in/vasile-breban/)
-* Portfolio: [View my portfolio](https://vasibreban27.github.io/)
+The project aims to implement and evaluate optimization strategies 
+through reproducible computational experiments and comparative 
+performance analysis.
+
+**Technologies:** Python, NumPy, Pandas, Matplotlib, Bayesian Methods.
+
+**Focus:** Mathematical Optimization · Financial Modeling ·
+Statistical Analysis · Research
+
+---
+
+### Distributed Microservices System
+
+A distributed application designed around independently deployable
+microservices, with containerized infrastructure, dedicated databases
+and centralized request routing.
+
+The project explores service separation, inter-service communication,
+API design and distributed application architecture.
+
+**Technologies:** Java, Spring Boot, PostgreSQL, Docker,
+Docker Compose, Traefik.
+
+**Focus:** Microservices · Distributed Systems · Backend Architecture ·
+Containerization
+
+---
+
+### TACO Trash Instance Segmentation
+
+A computer vision project focused on detecting and segmenting waste
+objects in real-world images using the TACO dataset.
+
+The project explores deep learning techniques for object detection
+and instance segmentation using the Mask R-CNN architecture.
+
+**Technologies:** Python, PyTorch, Mask R-CNN, Jupyter Notebook.
+
+**Focus:** Deep Learning · Computer Vision · Instance Segmentation
+
+---
+
+### BFMS — Billing and Financial Management System
+
+**Industry Project | Holisun**
+
+A financial management application developed collaboratively during 
+my software development internship.
+
+My contributions included business functionality, financial data
+management, reporting, validation and application testing.
+
+**Technologies:** PHP, Laravel, Blade, MySQL, Tailwind CSS.
+
+**Focus:** Business Logic · Financial Applications · Database Design ·
+Collaborative Development
+
+---
+
+### Semantic Parking Detector
+
+**Collaborative Academic Project | In Development**
+
+A computer vision application for detecting occupied and available
+parking spaces using image processing and machine learning techniques.
+
+The project explores classical image processing approaches alongside
+deep learning-based detection methods using the PKLot dataset.
+
+**Technologies:** Python, OpenCV, YOLO, PKLot Dataset.
+
+**Focus:** Computer Vision · Object Detection · Image Processing ·
+Machine Learning
+
+[View Repository](https://github.com/andrei-mandroc/Semantic-Parking-Detector)
+
+---
+
+## Current Focus
+
+I am currently developing my knowledge and practical experience in:
+
+- Backend engineering and software architecture.
+- Distributed systems and microservice-based applications.
+- Automated testing and software quality.
+- Bayesian methods and financial portfolio optimization.
+- Agentic AI and multi-agent software development workflows.
+- AI-assisted software engineering and development automation.
+
+I am particularly interested in how intelligent agents and modern 
+AI tools can improve software development processes while maintaining
+code quality, reliability and engineering standards.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=vasibreban27&show_icons=true&hide_border=true&theme=transparent&hide_rank=true"
+    alt="GitHub Statistics"
+    height="160"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasibreban27&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+    alt="Most Used Languages"
+    height="160"
+  />
+</p>
+
+---
+
+## Contact
+
+<p>
+  <a href="https://www.linkedin.com/in/vasile-breban/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://vasibreban27.github.io/">
+    <img src="https://skillicons.dev/icons?i=github" width="35" alt="Portfolio" />
+  </a>
+</p>
+
+- **LinkedIn:** [linkedin.com/in/vasile-breban](https://www.linkedin.com/in/vasile-breban/)
+- **Portfolio:** [vasibreban27.github.io](https://vasibreban27.github.io/)
+- **Location:** Cluj-Napoca, Romania
+
