@@ -249,16 +249,7 @@ code quality, reliability and engineering standards.
 ## GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=vasibreban27&show_icons=true&hide_border=true&theme=transparent&hide_rank=true"
-    alt="GitHub Statistics"
-    height="160"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasibreban27&layout=compact&hide_border=true&theme=transparent&langs_count=6"
-    alt="Most Used Languages"
-    height="160"
-  />
+  <img src="./assets/profile-stats.svg" alt="Public GitHub activity and most used languages" width="760" />
 </p>
 
 ---
