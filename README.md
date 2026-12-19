@@ -179,37 +179,6 @@ Asynchronous Messaging · Real-Time Monitoring · Cloud Deployment
 
 ---
 
-### TACO Trash Instance Segmentation
-
-A computer vision project focused on detecting and segmenting waste
-objects in real-world images using the TACO dataset.
-
-The project explores deep learning techniques for object detection
-and instance segmentation using the Mask R-CNN architecture.
-
-**Technologies:** Python, PyTorch, Mask R-CNN, Jupyter Notebook.
-
-**Focus:** Deep Learning · Computer Vision · Instance Segmentation
-
----
-
-### BFMS — Billing and Financial Management System
-
-**Industry Project | Holisun**
-
-A financial management application developed collaboratively during 
-my software development internship.
-
-My contributions included business functionality, financial data
-management, reporting, validation and application testing.
-
-**Technologies:** PHP, Laravel, Blade, MySQL, Tailwind CSS.
-
-**Focus:** Business Logic · Financial Applications · Database Design ·
-Collaborative Development
-
----
-
 ### Semantic Parking Detector
 
 **Collaborative Academic Project | In Development**
