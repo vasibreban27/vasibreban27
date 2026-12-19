@@ -150,20 +150,32 @@ Statistical Analysis · Research
 
 ---
 
-### Distributed Microservices System
+### Volt Energy Management System — Distributed Microservices
 
-A distributed application designed around independently deployable
-microservices, with containerized infrastructure, dedicated databases
-and centralized request routing.
+**Full-Stack Academic Project | Completed**
 
-The project explores service separation, inter-service communication,
-API design and distributed application architecture.
+A distributed energy management platform built with independently deployable
+microservices for smart meter administration, consumption monitoring, and
+real-time overconsumption alerts.
 
-**Technologies:** Java, Spring Boot, PostgreSQL, Docker,
-Docker Compose, Traefik.
+Designed an event-driven architecture using RabbitMQ for asynchronous
+communication, load-balanced telemetry processing across monitoring replicas,
+and WebSocket notifications. The system also provides role-based access,
+secure authentication, a React dashboard, and customer support with optional
+AI-assisted responses.
 
-**Focus:** Microservices · Distributed Systems · Backend Architecture ·
-Containerization
+Containerized the application with Docker Compose and Traefik, implemented
+automated testing and CI/CD pipelines, and successfully deployed the system
+to Microsoft Azure.
+
+**Technologies:** Java, Spring Boot, Spring Security, PostgreSQL, RabbitMQ,
+React, TypeScript, Docker, Docker Compose, Traefik, WebSockets, GitLab CI/CD,
+Microsoft Azure.
+
+**Focus:** Distributed Systems · Event-Driven Microservices ·
+Asynchronous Messaging · Real-Time Monitoring · Cloud Deployment
+
+[View Repository](https://github.com/vasibreban27/volt-energy-management-system)
 
 ---
 
