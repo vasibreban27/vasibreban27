@@ -33,25 +33,70 @@ while True:
     page += 1
 
 now = dt.datetime.now(dt.timezone.utc)
-try:
-    cutoff = now.replace(year=now.year - 1)
-except ValueError:
-    cutoff = now.replace(year=now.year - 1, day=28)
+cutoff = now - dt.timedelta(days=183)
+extensions = {
+    ".java": "Java", ".kt": "Kotlin", ".py": "Python",
+    ".ts": "TypeScript", ".tsx": "TypeScript", ".js": "JavaScript",
+    ".jsx": "JavaScript", ".php": "PHP", ".c": "C", ".h": "C/C++",
+    ".cpp": "C++", ".cc": "C++", ".hpp": "C++", ".cs": "C#",
+    ".html": "HTML", ".css": "CSS", ".scss": "SCSS", ".vue": "Vue",
+    ".go": "Go", ".rs": "Rust", ".rb": "Ruby", ".sql": "SQL",
+    ".sh": "Shell", ".ps1": "PowerShell", ".clp": "CLIPS",
+    ".yaml": "YAML", ".yml": "YAML", ".swift": "Swift",
+}
+ignored_dirs = {"node_modules", "vendor", "dist", "build", "target",
+                "generated", ".venv", "venv", "docs", "coverage"}
+def language(filename):
+    path = Path(filename.lower())
+    if ignored_dirs.intersection(path.parts) or path.name.endswith((".min.js", ".min.css", ".d.ts")):
+        return None
+    if path.name in {"dockerfile", "containerfile"} or path.name.startswith("dockerfile."):
+        return "Dockerfile"
+    return extensions.get(path.suffix)
+
 languages = collections.Counter()
 active_repos = 0
+seen = set()
 for repo in repos:
     if repo["name"].lower() == owner.lower() or not repo.get("pushed_at"):
         continue
-    pushed = dt.datetime.fromisoformat(repo["pushed_at"].replace("Z", "+00:00"))
-    if pushed < cutoff:
+    if dt.datetime.fromisoformat(repo["pushed_at"].replace("Z", "+00:00")) < cutoff:
         continue
-    active_repos += 1
-    counts = api("/repos/" + repo["full_name"] + "/languages")
-    counts.pop("Jupyter Notebook", None)
-    languages.update(counts)
-print(f"Active public non-fork repositories: {active_repos}")
+    base = "/repos/" + repo["full_name"] + "/commits"
+    page = 1
+    used = False
+    while True:
+        params = urllib.parse.urlencode({"author": owner, "since": cutoff.isoformat(),
+                                         "per_page": 100, "page": page})
+        batch = api(base + "?" + params)
+        for commit in batch:
+            sha = commit["sha"]
+            if sha in seen or len(commit.get("parents", [])) > 1:
+                continue
+            seen.add(sha)
+            detail = api(base + "/" + sha + "?per_page=100&page=1")
+            files = detail.get("files", [])
+            kinds = set()
+            file_page = 1
+            while True:
+                for file in files:
+                    if file.get("status") != "removed":
+                        kind = language(file["filename"])
+                        if kind:
+                            kinds.add(kind)
+                if len(files) < 100 or file_page >= 30:
+                    break
+                file_page += 1
+                files = api(base + "/" + sha + f"?per_page=100&page={file_page}").get("files", [])
+            languages.update(kinds)
+            used = used or bool(kinds)
+        if len(batch) < 100:
+            break
+        page += 1
+    active_repos += int(used)
+print(f"Repositories with recent authored code commits: {active_repos}")
 for name, count in languages.most_common():
-    print(f"{name}: {count} bytes ({100 * count / sum(languages.values()):.2f}%)")
+    print(f"{name}: {count} commit-language occurrences ({100 * count / sum(languages.values()):.2f}%)")
 
 query = """query($login:String!){
   user(login:$login){
@@ -102,7 +147,7 @@ for i, (name, value) in enumerate(top):
             f'<rect x="555" y="{y-9}" width="{max(1, pct*1.35):.2f}" height="5" rx="2" fill="{colors[i]}"/>']
 if not top:
     svg.append(label(398, 66, "No language data available"))
-svg += [label(24, 365, f"Languages: {active_repos} public non-fork repos pushed in the last 12 months · By bytes · No notebooks", 11, "#8b949e"),
+svg += [label(24, 365, f"Last 183 days · {active_repos} public repos · Authored default-branch commits · By language occurrences", 11, "#8b949e"),
         label(24, 385, "Updated " + now.date().isoformat() + " UTC", 12, "#8b949e"),
         '</g></svg>']
 path = Path("assets/profile-stats.svg")
